@@ -1,31 +1,146 @@
 {
- "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
- "fingerprint": "0d8fd29848b6e5e8cc259b1cc9978bfc44a1829a765f5d9eab8c6d451f882046",
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Monitor an Intel Arc Pro B60 GPU in Cockpit with live telemetry and history collected from xpu-smi.",
+   "icon_sha256": "c8a74f8141001088abd49ce02fa1ed88c61333d465aba853f146ddfb16dae934",
+   "language": "Python",
+   "license": "MIT",
+   "override_sha256": "f7724284b72c04697ab02b02867b6b895013e9f08a187fd1c1fd50436b4e08d5",
+   "owner": "CT-Infrastructure",
+   "repo": "cockpit-intel-gpu-overview",
+   "topics": [
+    "cockpit",
+    "complete-tech",
+    "completetech",
+    "intel-gpu",
+    "monitoring",
+    "python",
+    "systemd",
+    "workspace",
+    "xpu-smi"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "45826da2f13e6a773ebad5c11bd300bd0bf48d42c21d75e7ad5cc2403fb42993"
+   },
+   "assets/banner.jpg": {
+    "sha256": "c7ea6a31e72153f18f80d7090abdef05e7ae91aaa666e1ab97a1039e2dff491e"
+   },
+   "docs/images/banner.png": {
+    "sha256": "7659ae659093318de465e14b7d3ed86d787542c3efc92858bc732406f98f2833"
+   },
+   "docs/images/card.svg": {
+    "sha256": "a6ed37ab373524fc532069d18850e70c168a834bc60ca16344dd3b311f77274f"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "de61b5492a82539b8e9226572e9c42bb1fe8e2937648ab323e5303c9673e1698",
  "inputs": {
-  "description": "Cockpit extension that shows Intel Arc Pro B60 GPU telemetry collected from xpu-smi.",
-  "icon_sha256": null,
+  "description": "Monitor an Intel Arc Pro B60 GPU in Cockpit with live telemetry and history collected from xpu-smi.",
+  "icon_sha256": "c8a74f8141001088abd49ce02fa1ed88c61333d465aba853f146ddfb16dae934",
   "language": "Python",
   "license": "MIT",
-  "override_sha256": null,
-  "owner": "CompleteTech-LLC",
+  "override_sha256": "f7724284b72c04697ab02b02867b6b895013e9f08a187fd1c1fd50436b4e08d5",
+  "owner": "CT-Infrastructure",
   "repo": "cockpit-intel-gpu-overview",
   "topics": [
    "cockpit",
    "complete-tech",
+   "completetech",
    "intel-gpu",
    "monitoring",
+   "python",
    "systemd",
+   "workspace",
    "xpu-smi"
   ],
   "type": "workspace",
   "visibility": "public"
  },
  "outputs": {
-  "card.svg": {
-   "bytes": 21114,
-   "fingerprint": "0d8fd29848b6e5e8cc259b1cc9978bfc44a1829a765f5d9eab8c6d451f882046",
+  "banner.png": {
+   "bytes": 178847,
+   "chips": [
+    {
+     "box": [
+      520,
+      238.6,
+      180.3,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "Intel Arc Pro B60"
+    },
+    {
+     "box": [
+      712.3,
+      238.6,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      820.4,
+      238.6,
+      63.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "MIT"
+    }
+   ],
+   "fingerprint": "de61b5492a82539b8e9226572e9c42bb1fe8e2937648ab323e5303c9673e1698",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
    "repository_id": 1210481605,
-   "sha256": "508f44790ce8f68386e6168cf9399b89f0e691f7743ced826cd24d99e060e09d"
+   "scale": 2,
+   "sha256": "7659ae659093318de465e14b7d3ed86d787542c3efc92858bc732406f98f2833"
+  },
+  "card.svg": {
+   "bytes": 32549,
+   "fingerprint": "de61b5492a82539b8e9226572e9c42bb1fe8e2937648ab323e5303c9673e1698",
+   "repository_id": 1210481605,
+   "sha256": "a6ed37ab373524fc532069d18850e70c168a834bc60ca16344dd3b311f77274f"
+  }
+ },
+ "provenance": {
+  "fingerprint": "de61b5492a82539b8e9226572e9c42bb1fe8e2937648ab323e5303c9673e1698",
+  "first_run_at": "2026-12-28T23:03:28Z",
+  "last_changed_at": "2026-12-28T23:03:28Z",
+  "last_run_at": "2026-12-28T23:03:28Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/banner.jpg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CT-Infrastructure/cockpit-intel-gpu-overview",
+   "kind": "repo"
   }
  },
  "schema": 1,

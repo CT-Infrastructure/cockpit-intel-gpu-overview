@@ -1,0 +1,4 @@
+for: CT-Infrastructure/cockpit-intel-gpu-overview
+chips:
+  key:
+  - Intel Arc Pro B60
